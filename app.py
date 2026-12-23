@@ -6,7 +6,7 @@ app = Flask(__name__)
 def home():
     return """
     <h1>Hello Python</h1>
-    <h2>v1</h2>
+    <h2>v2</h2>
     <h3>This is python and deplyed using Docker CI/CD pipeline with jenkins.</h3>
     """
 
